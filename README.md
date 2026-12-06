@@ -323,3 +323,7 @@ ari-inler-bal-icinde/
 Bu proje [MIT Lisansı](LICENSE) ile korunmaktadır.
 
 Bu manifesto ve model; Yunus Emre'nin, Pir Sultan'ın, Niyâzî-i Mısrî'nin, Mevlânâ'nın, Hallâc-ı Mansûr'un, Spinoza'nın, Meister Eckhart'ın ve cümle ariflerin müşterek manevi mirasına hürmeten açık kaynak olarak insanlığın istifadesine sunulmuştur. Hakikate kanat çırpan, deryada erimeye talip olan herkese açıktır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
