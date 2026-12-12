@@ -324,10 +324,12 @@ Bu proje [MIT Lisansı](LICENSE) ile korunmaktadır.
 
 Bu manifesto ve model; Yunus Emre'nin, Pir Sultan'ın, Niyâzî-i Mısrî'nin, Mevlânâ'nın, Hallâc-ı Mansûr'un, Spinoza'nın, Meister Eckhart'ın ve cümle ariflerin müşterek manevi mirasına hürmeten açık kaynak olarak insanlığın istifadesine sunulmuştur. Hakikate kanat çırpan, deryada erimeye talip olan herkese açıktır.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
